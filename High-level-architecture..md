@@ -17,7 +17,7 @@ However, the project is **deployed to Azure App Service**, providing a scalable 
 
 </br></br>
 
-Currently only the table for TaxRate is implemented by mocking through context. 
+Currently only the table for TaxBand is implemented by mocking through context. 
 But here is a suggestion for future. 
 
 
