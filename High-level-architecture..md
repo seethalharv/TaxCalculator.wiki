@@ -14,3 +14,20 @@ However, the project is **deployed to Azure App Service**, providing a scalable 
 
 
 <img width="1313" height="580" alt="image" src="https://github.com/user-attachments/assets/c655b568-0d58-4486-a710-1c1b48a9b5d0" />
+
+Currently only the table for TaxRate is implemented by mocking through context. 
+But here is a suggestion for future. 
+
++-------------+           +--------------------+           +----------------------+
+|   TaxBands  |           |      Users         |           |  CalculationResults  |
++-------------+           +--------------------+           +----------------------+
+| Id (PK)     |           | Id (PK)            |           | Id (PK)              |
+| LowerLimit  |           | FirstName          |           | UserId (FK)          |
+| UpperLimit  |           | LastName           |           | GrossAnnual          |
+| TaxRate     |           | Email              |           | NetAnnual            |
+| CreatedAt   |           | PasswordHash       |           | AnnualTax            |
+| UpdatedAt   |           | CreatedAt          |           | MonthlyTax           |
++-------------+           | UpdatedAt          |           | NetMonthly           |
+                          +--------------------+           | GrossMonthly         |
+                                                           | CreatedAt            |
+                                                           +----------------------+
