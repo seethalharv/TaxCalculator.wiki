@@ -15,7 +15,7 @@ However, the project is **deployed to Azure App Service**, providing a scalable 
 
 <img width="1313" height="580" alt="image" src="https://github.com/user-attachments/assets/c655b568-0d58-4486-a710-1c1b48a9b5d0" />
 
-</br></br>
+<br><br>
 
 Currently only the table for TaxBand is implemented by mocking through context. 
 But here is a suggestion for future. 
